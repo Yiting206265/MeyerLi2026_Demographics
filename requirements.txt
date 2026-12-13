@@ -1,5 +1,6 @@
 bokeh==2.4.3
 numpy==1.26.4
+pyarrow==18.1.0
 scipy
 streamlit
 matplotlib
