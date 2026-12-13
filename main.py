@@ -27,7 +27,4 @@ pages = {
 
 pg = st.navigation(pages)
 
-from importlib.metadata import version
-st.write({p: version(p) for p in ["numpy", "pyarrow", "streamlit"]})
-
 pg.run()
